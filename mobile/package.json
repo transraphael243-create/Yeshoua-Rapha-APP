@@ -1,0 +1,14 @@
+{
+  "name": "yeshoua-rapha-mobile",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/check-build.js",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/cli": "^7.4.3"
+  }
+}

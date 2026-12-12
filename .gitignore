@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Build outputs
+build/
+dist/
+*.spec-e
+*.exe
+*.msi
+*.apk
+*.aab
+
+# Android / packaging
+bin/
+.gradle/
+android/.gradle/
+android/app/build/
+mobile/android/
+mobile/node_modules/
+
+# Local generated or personal data
+sauvegardes/
+ordonnances/
+*.log
+bz.log
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
