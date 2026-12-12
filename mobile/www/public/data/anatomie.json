@@ -1,0 +1,466 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "nom": "Tête",
+      "parent_id": null,
+      "ordre_anatomique": 1
+    },
+    {
+      "id": 2,
+      "nom": "Yeux",
+      "parent_id": 1,
+      "ordre_anatomique": 1
+    },
+    {
+      "id": 3,
+      "nom": "Sourcils",
+      "parent_id": 2,
+      "ordre_anatomique": 1
+    },
+    {
+      "id": 5,
+      "nom": "Gorge",
+      "parent_id": 4,
+      "ordre_anatomique": 1
+    },
+    {
+      "id": 4,
+      "nom": "Cou",
+      "parent_id": null,
+      "ordre_anatomique": 2
+    },
+    {
+      "id": 7,
+      "nom": "Cheveux & Cuir chevelu",
+      "parent_id": 1,
+      "ordre_anatomique": 2
+    },
+    {
+      "id": 6,
+      "nom": "Poitrine",
+      "parent_id": null,
+      "ordre_anatomique": 3
+    },
+    {
+      "id": 8,
+      "nom": "Front & Tempes",
+      "parent_id": 1,
+      "ordre_anatomique": 3
+    },
+    {
+      "id": 9,
+      "nom": "Yeux & Sourcils",
+      "parent_id": 1,
+      "ordre_anatomique": 4
+    },
+    {
+      "id": 10,
+      "nom": "Nez & Sinus",
+      "parent_id": 1,
+      "ordre_anatomique": 5
+    },
+    {
+      "id": 11,
+      "nom": "Bouche, Lèvres & Langue",
+      "parent_id": 1,
+      "ordre_anatomique": 6
+    },
+    {
+      "id": 12,
+      "nom": "Cou & Gorge",
+      "parent_id": null,
+      "ordre_anatomique": 7
+    },
+    {
+      "id": 13,
+      "nom": "Nuque & Muscles du cou",
+      "parent_id": 12,
+      "ordre_anatomique": 8
+    },
+    {
+      "id": 14,
+      "nom": "Pharynx, Larynx & Amygdales",
+      "parent_id": 12,
+      "ordre_anatomique": 9
+    },
+    {
+      "id": 15,
+      "nom": "Membres supérieurs",
+      "parent_id": null,
+      "ordre_anatomique": 10
+    },
+    {
+      "id": 16,
+      "nom": "Épaules, Bras & Coudes",
+      "parent_id": 15,
+      "ordre_anatomique": 11
+    },
+    {
+      "id": 17,
+      "nom": "Poignets, Mains & Doigts",
+      "parent_id": 15,
+      "ordre_anatomique": 12
+    },
+    {
+      "id": 18,
+      "nom": "Poitrine, Torse & Cœur",
+      "parent_id": null,
+      "ordre_anatomique": 13
+    },
+    {
+      "id": 19,
+      "nom": "Thorax & Voies respiratoires",
+      "parent_id": 18,
+      "ordre_anatomique": 14
+    },
+    {
+      "id": 20,
+      "nom": "Cœur & Circulation thoracique",
+      "parent_id": 18,
+      "ordre_anatomique": 15
+    },
+    {
+      "id": 21,
+      "nom": "Ventre, Estomac & Reins",
+      "parent_id": null,
+      "ordre_anatomique": 16
+    },
+    {
+      "id": 22,
+      "nom": "Estomac & Digestion",
+      "parent_id": 21,
+      "ordre_anatomique": 17
+    },
+    {
+      "id": 23,
+      "nom": "Abdomen & Intestins",
+      "parent_id": 21,
+      "ordre_anatomique": 18
+    },
+    {
+      "id": 24,
+      "nom": "Reins & Voies urinaires",
+      "parent_id": 21,
+      "ordre_anatomique": 19
+    },
+    {
+      "id": 25,
+      "nom": "Colonne vertébrale & Dos",
+      "parent_id": null,
+      "ordre_anatomique": 20
+    },
+    {
+      "id": 26,
+      "nom": "Rachis dorsal & Lombaires",
+      "parent_id": 25,
+      "ordre_anatomique": 21
+    },
+    {
+      "id": 27,
+      "nom": "Membres inférieurs (Jambes & Pieds)",
+      "parent_id": null,
+      "ordre_anatomique": 22
+    },
+    {
+      "id": 28,
+      "nom": "Hanches, Cuisses & Genoux",
+      "parent_id": 27,
+      "ordre_anatomique": 23
+    },
+    {
+      "id": 29,
+      "nom": "Jambes, Mollets & Chevilles",
+      "parent_id": 27,
+      "ordre_anatomique": 24
+    },
+    {
+      "id": 30,
+      "nom": "Pieds, Talons & Orteils",
+      "parent_id": 27,
+      "ordre_anatomique": 25
+    }
+  ],
+  "maladies": [
+    {
+      "id": 1,
+      "categorie_id": 3,
+      "nom_maladie": "Irritation et desquamation des sourcils",
+      "symptomes": "Rougeurs, démangeaisons ou petites squames sur la zone des sourcils.",
+      "traitement_ordonne": "1. Tête / Sourcils : nettoyer délicatement avec une compresse tiède propre.\n2. Zone locale : appliquer un soin doux non irritant.\n3. Descendre progressivement selon les consignes médicales.",
+      "precautions": "Éviter de gratter ou d'appliquer des produits agressifs près des yeux.",
+      "signes_alerte": "consulter si l'œil rougit, fait mal ou suppure.",
+      "verset_reference": "Ésaïe 53:5",
+      "verset_texte": "Et c'est par ses meurtrissures que nous sommes guéris.",
+      "priere_texte": "Seigneur Yeshoua Rapha, accorde la guérison, la paix intérieure et la fermeté de la foi.",
+      "audio_fichier": "priere_sourcils.mp3",
+      "chemin_anatomique": "Tête > Yeux > Sourcils"
+    },
+    {
+      "id": 2,
+      "categorie_id": 5,
+      "nom_maladie": "Irritation et mal de gorge",
+      "symptomes": "Gêne à la déglutition, gorge sèche ou irritée.",
+      "traitement_ordonne": "1. Tête / Nez-bouche : maintenir une bonne hydratation.\n2. Cou / Gorge : gargarisme tiède apaisant et repos vocal.\n3. Poitrine : surveiller la respiration si une toux accompagne l'irritation.",
+      "precautions": "Consulter un professionnel de santé en cas de fièvre élevée ou de gêne respiratoire.",
+      "signes_alerte": "",
+      "verset_reference": "Psaume 103:2-3",
+      "verset_texte": "Mon âme, bénis l'Éternel... C'est lui qui guérit toutes tes maladies.",
+      "priere_texte": "Père, fortifie la gorge et le souffle, et donne une paix profonde dans le cœur.",
+      "audio_fichier": "priere_gorge.mp3",
+      "chemin_anatomique": "Cou > Gorge"
+    },
+    {
+      "id": 3,
+      "categorie_id": 6,
+      "nom_maladie": "Tension thoracique légère liée au stress",
+      "symptomes": "Sensation de serrement léger au niveau de la poitrine sans douleur aiguë.",
+      "traitement_ordonne": "1. Tête : respiration lente et calme, repos mental.\n2. Cou / Épaules : relâcher les tensions musculaires.\n3. Poitrine : respiration diaphragmatique posée au calme.",
+      "precautions": "En cas de douleur thoracique forte, irradiante ou d'essoufflement, consulter en urgence.",
+      "signes_alerte": "",
+      "verset_reference": "Jean 14:27",
+      "verset_texte": "Je vous laisse la paix, je vous donne ma paix ; je ne vous la donne pas comme le monde la donne.",
+      "priere_texte": "Seigneur, apaise toute inquiétude, restaure la paix intérieure et renouvelle la foi.",
+      "audio_fichier": "priere_poitrine.mp3",
+      "chemin_anatomique": "Poitrine"
+    },
+    {
+      "id": 4,
+      "categorie_id": 7,
+      "nom_maladie": "Chute de cheveux et cuir chevelu sec",
+      "symptomes": "Affinement capillaire, sécheresse du cuir chevelu, démangeaisons ou pellicules légères.",
+      "traitement_ordonne": "1. Huile végétale tiède (ricin, coco ou karité fondu) : masser le cuir chevelu 5 min, 2 à 3 fois/semaine.\n2. Infusion de plantes (moringa, romarin ou ortie) : rincer après lavage doux, 1 à 2 fois/semaine.\n3. Suivi : observer la diminution de la casse et l'apaisement sur 3 à 4 semaines.",
+      "precautions": "Éviter défrisages ou produits agressifs ; consulter si plaques chauves étendues, suintement ou plaies.",
+      "signes_alerte": "consulter si plaques chauves étendues, suintement ou plaies.",
+      "verset_reference": "Luc 12:7",
+      "verset_texte": "Dieu veille sur chaque détail de notre être, jusque dans les moindres cheveux de la tête.",
+      "priere_texte": "Seigneur Yeshoua Rapha, fortifie et restaure, accorde la santé et la paix intérieure.",
+      "audio_fichier": "priere_cheveux.mp3",
+      "chemin_anatomique": "Tête > Cheveux & Cuir chevelu"
+    },
+    {
+      "id": 5,
+      "categorie_id": 8,
+      "nom_maladie": "Céphalée de tension frontale et fatigue mentale",
+      "symptomes": "Pesanteur ou barre sur le front et les tempes, fatigue oculaire ou nerveuse.",
+      "traitement_ordonne": "1. Huile / baume apaisant : application légère (coco ou baume doux) sur les tempes en évitant les yeux.\n2. Tisane relaxante : citronnelle, mélisse ou gingembre doux, 1 tasse tiède 1 à 2 fois/jour.\n3. Suivi : repos au calme, hydratation et évaluation de la douleur sur 48 heures.",
+      "precautions": "Consulter en urgence si douleur brutale intense, fièvre élevée, raideur de la nuque ou trouble visuel.",
+      "signes_alerte": "Consulter en urgence si douleur brutale intense, fièvre élevée, raideur de la nuque ou trouble visuel.",
+      "verset_reference": "Psaume 4:8",
+      "verset_texte": "Le repos et le sommeil paisible sont donnés par Dieu qui assure la sécurité.",
+      "priere_texte": "Seigneur, apaise l'esprit et le front, donne le repos et la clarté.",
+      "audio_fichier": "priere_front.mp3",
+      "chemin_anatomique": "Tête > Front & Tempes"
+    },
+    {
+      "id": 6,
+      "categorie_id": 10,
+      "nom_maladie": "Congestion nasale et gêne sinusale légère",
+      "symptomes": "Nez bouché, écoulement clair, sensation de lourdeur sous les pommettes ou au niveau du nez.",
+      "traitement_ordonne": "1. Inhalation vapeur : eau chaude avec feuilles d'eucalyptus, citronnelle ou basilic (5 à 8 min, yeux fermés).\n2. Boisson chaude : infusion gingembre + citron + miel (si plus d'un an), 2 fois/jour.\n3. Suivi : mouchage doux et surveillance pendant 4 à 5 jours.",
+      "precautions": "Rester au chaud quelques minutes après inhalation ; consulter si forte fièvre ou douleur faciale vive.",
+      "signes_alerte": "consulter si forte fièvre ou douleur faciale vive.",
+      "verset_reference": "Psaume 103:3",
+      "verset_texte": "Dieu pardonne les fautes et relève le corps de toutes ses maladies.",
+      "priere_texte": "Seigneur, libère le souffle et apaise toute gêne respiratoire haute.",
+      "audio_fichier": "priere_nez.mp3",
+      "chemin_anatomique": "Tête > Nez & Sinus"
+    },
+    {
+      "id": 7,
+      "categorie_id": 11,
+      "nom_maladie": "Inflammation buccale, aphtes ou gerçures des lèvres",
+      "symptomes": "Petite lésion douloureuse dans la bouche, lèvres sèches ou langue sensible.",
+      "traitement_ordonne": "1. Bain de bouche : eau tiède légèrement salée ou infusion tiède de feuilles de goyavier/sauge (à recracher).\n2. Lèvres : beurre de karité ou huile de coco pure, plusieurs fois/jour.\n3. Suivi : observer la cicatrisation progressive en 5 à 7 jours.",
+      "precautions": "Éviter aliments très acides, pimentés ou brûlants ; consulter si la lésion persiste plus de 10 jours ou avec fièvre.",
+      "signes_alerte": "consulter si la lésion persiste plus de 10 jours ou avec fièvre.",
+      "verset_reference": "Proverbes 4:22",
+      "verset_texte": "Les paroles de sagesse apportent la vie et la santé à tout le corps.",
+      "priere_texte": "Seigneur, restaure les tissus et accorde une bouche et une parole en paix.",
+      "audio_fichier": "priere_bouche.mp3",
+      "chemin_anatomique": "Tête > Bouche, Lèvres & Langue"
+    },
+    {
+      "id": 8,
+      "categorie_id": 14,
+      "nom_maladie": "Pharyngite, enrouement et irritation des amygdales",
+      "symptomes": "Mal de gorge, voix enrouée (larynx), gêne en avalant (pharynx) ou amygdales sensibles.",
+      "traitement_ordonne": "1. Gargarisme : infusion tiède de gingembre doux, citron ou feuilles de goyavier/sauge (recracher).\n2. Soin externe : compresse tiède ou huile douce sur l'avant du cou avec protection légère.\n3. Suivi : repos vocal, boissons tièdes et suivi sur 3 à 5 jours.",
+      "precautions": "Consulter rapidement en cas de gêne respiratoire, difficulté à avaler sa salive ou forte fièvre persistante.",
+      "signes_alerte": "Consulter rapidement en cas de gêne respiratoire, difficulté à avaler sa salive ou forte fièvre persistante.",
+      "verset_reference": "Psaume 103:2-3",
+      "verset_texte": "Bénir le Seigneur pour sa bonté et pour la guérison qu'il accorde.",
+      "priere_texte": "Père, fortifie la gorge et le souffle, et donne une paix profonde dans le cœur.",
+      "audio_fichier": "priere_gorge.mp3",
+      "chemin_anatomique": "Cou & Gorge > Pharynx, Larynx & Amygdales"
+    },
+    {
+      "id": 9,
+      "categorie_id": 13,
+      "nom_maladie": "Raideur de la nuque et contracture cervicale",
+      "symptomes": "Cou raide, douleur modérée en tournant la tête, tension musculaire cervicale.",
+      "traitement_ordonne": "1. Massage doux : huile tiède (huile végétale ou baume doux) massée lentement sur la nuque.\n2. Mobilité : mouvements lents sans forcer et oreiller adapté.\n3. Suivi : vérifier la souplesse sur 3 à 4 jours.",
+      "precautions": "Consulter immédiatement si raideur accompagnée de fièvre, céphalée sévère, fourmillements ou après un choc.",
+      "signes_alerte": "Consulter immédiatement si raideur accompagnée de fièvre, céphalée sévère, fourmillements ou après un choc.",
+      "verset_reference": "Matthieu 11:28",
+      "verset_texte": "Le Seigneur invite ceux qui sont fatigués et chargés à venir trouver le repos.",
+      "priere_texte": "Seigneur, délie les tensions et fortifie le corps dans le calme.",
+      "audio_fichier": "priere_nuque.mp3",
+      "chemin_anatomique": "Cou & Gorge > Nuque & Muscles du cou"
+    },
+    {
+      "id": 10,
+      "categorie_id": 16,
+      "nom_maladie": "Courbatures et fatigue des épaules, bras ou coudes",
+      "symptomes": "Douleur musculaire après effort, raideur de l'épaule ou gêne au coude.",
+      "traitement_ordonne": "1. Friction : massage avec huile tiède (ricin, gingembre macéré ou huile douce) des épaules vers les bras.\n2. Détente : bain ou compresse tiède 10 à 15 min.\n3. Suivi : limiter les charges lourdes 48 à 72 h et évaluer la douleur.",
+      "precautions": "Consulter si gonflement important, chaleur/rougeur articulaire, perte de force ou chute.",
+      "signes_alerte": "Consulter si gonflement important, chaleur/rougeur articulaire, perte de force ou chute.",
+      "verset_reference": "Ésaïe 40:29",
+      "verset_texte": "Dieu redonne de la force à celui qui est fatigué et augmente la vigueur.",
+      "priere_texte": "Seigneur, renouvelle la force des bras et des épaules.",
+      "audio_fichier": "priere_membres_sup.mp3",
+      "chemin_anatomique": "Membres supérieurs > Épaules, Bras & Coudes"
+    },
+    {
+      "id": 11,
+      "categorie_id": 17,
+      "nom_maladie": "Raideur des poignets, mains sèches ou gerçures",
+      "symptomes": "Peau des mains sèche ou gercée, raideur légère des poignets ou doigts.",
+      "traitement_ordonne": "1. Soin nourrissant : karité ou huile végétale tiède massée sur mains et poignets le soir.\n2. Bain tiède : trempage 10 min dans une eau tiède apaisante, puis séchage doux.\n3. Suivi : protéger les mains au travail et observer l'évolution sur 5 jours.",
+      "precautions": "Consulter si douleur articulaire persistante, gonflement marqué ou plaie infectée.",
+      "signes_alerte": "Consulter si douleur articulaire persistante, gonflement marqué ou plaie infectée.",
+      "verset_reference": "Psaume 90:17",
+      "verset_texte": "Que la bienveillance de Dieu soutienne et affermisse l'ouvrage de nos mains.",
+      "priere_texte": "Seigneur, bénis et fortifie les mains et accorde la guérison.",
+      "audio_fichier": "priere_mains.mp3",
+      "chemin_anatomique": "Membres supérieurs > Poignets, Mains & Doigts"
+    },
+    {
+      "id": 12,
+      "categorie_id": 19,
+      "nom_maladie": "Toux sèche ou encombrement bronchique léger",
+      "symptomes": "Quintes de toux, picotement thoracique léger, sécrétions modérées sans gêne respiratoire.",
+      "traitement_ordonne": "1. Tisane pectorale : infusion chaude de gingembre, citron, thym ou citronnelle, 1 à 3 tasses/jour.\n2. Application douce : baume ou huile apaisante légère sur le torse (adaptée à l'âge).\n3. Suivi : bonne hydratation et suivi sur 3 à 5 jours.",
+      "precautions": "Consulter en urgence en cas d'essoufflement au repos, douleur thoracique, sang ou forte fièvre.",
+      "signes_alerte": "Consulter en urgence en cas d'essoufflement au repos, douleur thoracique, sang ou forte fièvre.",
+      "verset_reference": "Psaume 118:17",
+      "verset_texte": "La confiance en Dieu garde la vie et permet de témoigner de ses œuvres.",
+      "priere_texte": "Seigneur, purifie et apaise la respiration et fortifie le souffle de vie.",
+      "audio_fichier": "priere_thorax.mp3",
+      "chemin_anatomique": "Poitrine, Torse & Cœur > Thorax & Voies respiratoires"
+    },
+    {
+      "id": 13,
+      "categorie_id": 20,
+      "nom_maladie": "Oppression thoracique liée au stress / palpitations légères passagères",
+      "symptomes": "Sensation de serrement léger lié au stress ou battements rapides brefs après émotion.",
+      "traitement_ordonne": "1. Apaisement : position assise calme, respiration lente (inspiration 4 s, expiration 6 s) et eau fraîche.\n2. Tisane relaxante : infusion douce (mélisse, citronnelle ou fleur d'oranger) hors prise de médicaments.\n3. Suivi : noter les déclencheurs et réduire le stress.",
+      "precautions": "URGENCE MÉDICALE si douleur thoracique forte, irradiation vers bras/mâchoire, sueurs froides, malaise ou essoufflement important.",
+      "signes_alerte": "URGENCE MÉDICALE si douleur thoracique forte, irradiation vers bras/mâchoire, sueurs froides, malaise ou essoufflement important.",
+      "verset_reference": "Jean 14:27",
+      "verset_texte": "La paix donnée par le Christ apaise le cœur et chasse la crainte.",
+      "priere_texte": "Seigneur, apaise toute inquiétude, restaure la paix intérieure et renouvelle la foi.",
+      "audio_fichier": "priere_poitrine.mp3",
+      "chemin_anatomique": "Poitrine, Torse & Cœur > Cœur & Circulation thoracique"
+    },
+    {
+      "id": 14,
+      "categorie_id": 22,
+      "nom_maladie": "Brûlures d'estomac, ballonnements et digestion difficile",
+      "symptomes": "Pesanteur après repas, remontées acides légères, ballonnements ou gaz.",
+      "traitement_ordonne": "1. Infusion digestive : gingembre doux, menthe, citronnelle ou graines de fenouil/anis après les repas.\n2. Hygiène alimentaire : repas légers, mastication lente, ne pas se coucher juste après manger.\n3. Suivi : observer l'amélioration sur 3 à 5 jours.",
+      "precautions": "Éviter excès d'épices fortes, alcool, café fort ou plats très gras ; consulter si douleur vive, vomissements ou selles noires.",
+      "signes_alerte": "consulter si douleur vive, vomissements ou selles noires.",
+      "verset_reference": "3 Jean 1:2",
+      "verset_texte": "Le souhait d'une bonne santé physique accompagne l'équilibre et la prospérité de l'âme.",
+      "priere_texte": "Seigneur, apaise l'estomac et accorde une digestion et une santé paisibles.",
+      "audio_fichier": "priere_estomac.mp3",
+      "chemin_anatomique": "Ventre, Estomac & Reins > Estomac & Digestion"
+    },
+    {
+      "id": 15,
+      "categorie_id": 23,
+      "nom_maladie": "Spasmes abdominaux légers ou transit ralenti",
+      "symptomes": "Crampes abdominales modérées, sensation de ventre gonflé ou constipation légère.",
+      "traitement_ordonne": "1. Hydratation & fibres : eau saine régulière et aliments riches en fibres (papaye, légumes verts).\n2. Massage abdominal : massage circulaire doux dans le sens horaire avec huile tiède.\n3. Suivi : surveiller le transit et l'hydratation sur 2 à 3 jours.",
+      "precautions": "Consulter rapidement si douleur abdominale intense/localisée, fièvre, vomissements répétés ou déshydratation.",
+      "signes_alerte": "Consulter rapidement si douleur abdominale intense/localisée, fièvre, vomissements répétés ou déshydratation.",
+      "verset_reference": "Psaume 107:20",
+      "verset_texte": "La parole de Dieu guérit et délivre de la détresse.",
+      "priere_texte": "Seigneur, ramène l'équilibre et le soulagement dans tout l'organisme.",
+      "audio_fichier": "priere_ventre.mp3",
+      "chemin_anatomique": "Ventre, Estomac & Reins > Abdomen & Intestins"
+    },
+    {
+      "id": 16,
+      "categorie_id": 24,
+      "nom_maladie": "Soutien des reins et inconfort urinaire léger / prévention par hydratation",
+      "symptomes": "Besoin de renforcer l'hydratation ou gêne lombaire basse légère sans fièvre ni douleur aiguë.",
+      "traitement_ordonne": "1. Hydratation : boire de l'eau saine répartie dans la journée selon les conseils reçus.\n2. Tisane douce : décoction légère traditionnelle (queues de cerises, hibiscus non sucré ou persil en petite quantité).\n3. Suivi : observer la clarté des urines et le confort sur 48 à 72 heures.",
+      "precautions": "Consulter un médecin en cas de douleur vive au flanc/dos, fièvre, brûlures urinaires marquées, sang dans les urines ou gonflements.",
+      "signes_alerte": "Consulter un médecin en cas de douleur vive au flanc/dos, fièvre, brûlures urinaires marquées, sang dans les urines ou gonflements.",
+      "verset_reference": "Psaume 139:14",
+      "verset_texte": "L'être humain est façonné avec sagesse et merveille dans ses fonctions vitales.",
+      "priere_texte": "Seigneur, garde et fortifie les fonctions vitales et accorde la sagesse du soin.",
+      "audio_fichier": "priere_reins.mp3",
+      "chemin_anatomique": "Ventre, Estomac & Reins > Reins & Voies urinaires"
+    },
+    {
+      "id": 17,
+      "categorie_id": 26,
+      "nom_maladie": "Lombalgie légère et fatigue de la colonne vertébrale",
+      "symptomes": "Douleur sourde dans le bas du dos ou le long de la colonne après effort ou station prolongée.",
+      "traitement_ordonne": "1. Chaleur et friction : massage doux avec huile tiède (ricin, gingembre ou baume doux) le long du dos.\n2. Posture & repos : éviter les charges lourdes, garder le dos droit et marcher calmement.\n3. Suivi : évaluer l'évolution de la douleur sur 3 à 7 jours.",
+      "precautions": "Consulter rapidement si la douleur descend dans la jambe, avec fourmillements, perte de force ou après un choc.",
+      "signes_alerte": "Consulter rapidement si la douleur descend dans la jambe, avec fourmillements, perte de force ou après un choc.",
+      "verset_reference": "Psaume 18:32",
+      "verset_texte": "Dieu ceint de force et rend le chemin sûr et affermi.",
+      "priere_texte": "Seigneur, soutiens la colonne et fortifie le dos avec douceur et stabilité.",
+      "audio_fichier": "priere_colonne.mp3",
+      "chemin_anatomique": "Colonne vertébrale & Dos > Rachis dorsal & Lombaires"
+    },
+    {
+      "id": 18,
+      "categorie_id": 28,
+      "nom_maladie": "Raideur des genoux et fatigue des cuisses",
+      "symptomes": "Gêne articulaire légère au genou ou lourdeur musculaire dans les cuisses.",
+      "traitement_ordonne": "1. Friction tiède : huile de massage ou huile végétale tiède autour du genou et sur la cuisse.\n2. Mouvement doux : mobiliser sans forcer et éviter les flexions brusques.\n3. Suivi : observer la souplesse et le confort sur 4 à 5 jours.",
+      "precautions": "Consulter si gonflement important, chaleur/rougeur, blocage articulaire ou traumatisme.",
+      "signes_alerte": "Consulter si gonflement important, chaleur/rougeur, blocage articulaire ou traumatisme.",
+      "verset_reference": "Hébreux 12:12",
+      "verset_texte": "L'appel à relever et affermir les mains affaiblies et les genoux chancelants.",
+      "priere_texte": "Seigneur, affermis les genoux et les jambes pour marcher en paix.",
+      "audio_fichier": "priere_genoux.mp3",
+      "chemin_anatomique": "Membres inférieurs (Jambes & Pieds) > Hanches, Cuisses & Genoux"
+    },
+    {
+      "id": 19,
+      "categorie_id": 29,
+      "nom_maladie": "Jambes lourdes et crampes légères du mollet",
+      "symptomes": "Jambes lourdes en fin de journée ou légère crampe musculaire au mollet.",
+      "traitement_ordonne": "1. Élévation et massage : surélever légèrement les jambes au repos et masser du bas vers le haut avec une huile douce.\n2. Hydratation & apports : boire de l'eau et consommer des aliments riches en potassium/magnésium.\n3. Suivi : vérifier l'amélioration sur 3 à 5 jours.",
+      "precautions": "Consulter rapidement si une seule jambe gonfle, devient rouge, chaude ou douloureuse au mollet.",
+      "signes_alerte": "Consulter rapidement si une seule jambe gonfle, devient rouge, chaude ou douloureuse au mollet.",
+      "verset_reference": "Psaume 119:105",
+      "verset_texte": "La parole de Dieu éclaire la marche et guide sur le chemin.",
+      "priere_texte": "Seigneur, allège la fatigue des jambes et dirige nos pas.",
+      "audio_fichier": "priere_jambes.mp3",
+      "chemin_anatomique": "Membres inférieurs (Jambes & Pieds) > Jambes, Mollets & Chevilles"
+    },
+    {
+      "id": 20,
+      "categorie_id": 30,
+      "nom_maladie": "Pieds fatigués, callosités ou sécheresse plantaire",
+      "symptomes": "Échauffement sous la plante, peau sèche ou épaissie aux pieds et talons.",
+      "traitement_ordonne": "1. Bain de pieds : eau tiède (avec sel doux ou infusion apaisante) 10 à 15 min, puis séchage soigneux.\n2. Soin nourrissant : beurre de karité ou huile végétale sur plante et talons, avec chaussettes propres.\n3. Suivi : chaussures confortables et suivi sur 5 à 7 jours.",
+      "precautions": "Prudence accrue chez les personnes diabétiques : éviter tout instrument tranchant et consulter si plaie ou rougeur.",
+      "signes_alerte": "Prudence accrue chez les personnes diabétiques : éviter tout instrument tranchant et consulter si plaie ou rougeur.",
+      "verset_reference": "Psaume 18:36",
+      "verset_texte": "Dieu élargit l'espace sous les pas afin que les pieds ne chancellent pas.",
+      "priere_texte": "Seigneur, repose les pieds et garde chaque pas dans la paix.",
+      "audio_fichier": "priere_pieds.mp3",
+      "chemin_anatomique": "Membres inférieurs (Jambes & Pieds) > Pieds, Talons & Orteils"
+    }
+  ]
+}
